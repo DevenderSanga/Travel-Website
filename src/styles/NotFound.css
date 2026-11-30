@@ -1,0 +1,98 @@
+
+.not-found-page {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 20px;
+  background: var(--bg);
+  text-align: center;
+}
+
+.not-found-content {
+  max-width: 650px;
+}
+
+.not-found-icon {
+  width: 85px;
+  height: 85px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--bg-secondary);
+  color: var(--accent);
+  font-size: 38px;
+}
+
+.not-found-code {
+  display: block;
+  color: var(--accent);
+  font-size: clamp(75px, 14vw, 125px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 5px;
+}
+
+.not-found-content h1 {
+  margin: 20px 0 14px;
+  color: var(--text-primary);
+  font-size: clamp(25px, 4vw, 36px);
+}
+
+.not-found-content p {
+  max-width: 500px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.not-found-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.not-found-home-btn,
+.not-found-explore-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 22px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.not-found-home-btn {
+  background: var(--accent);
+  color: #fff;
+}
+
+.not-found-explore-btn {
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  background: var(--bg-card);
+}
+
+.not-found-home-btn:hover,
+.not-found-explore-btn:hover {
+  transform: translateY(-3px);
+}
+
+@media (max-width: 480px) {
+  .not-found-actions {
+    flex-direction: column;
+  }
+
+  .not-found-home-btn,
+  .not-found-explore-btn {
+    width: 100%;
+  }
+}
